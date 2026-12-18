@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6b2d16">
+<title>My Little Recipe Book</title>
+<style>
+:root{--brown:#6b2d16;--orange:#e69a35;--cream:#fff8ef;--paper:#fffdf9;--ink:#30231d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+header{background:linear-gradient(135deg,#fff8ef,#f7e5d2);border-top:10px solid var(--orange);padding:38px 18px 26px;text-align:center}
+header h1{font-size:clamp(2rem,6vw,3.5rem);color:var(--brown);margin:0 0 10px}
+header p{margin:0;font-size:1.05rem}
+nav{position:sticky;top:0;z-index:5;background:var(--brown);padding:12px 10px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:8px 13px;border:1px solid #ffffff55;border-radius:30px;font:600 .9rem Arial,sans-serif}
+main{max-width:1000px;margin:auto;padding:22px 14px 45px}
+.intro{text-align:center;margin:8px auto 25px;max-width:680px;line-height:1.6}
+.filters{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:20px 0 30px}
+.filters button{border:1px solid var(--brown);background:var(--paper);color:var(--brown);padding:10px 16px;border-radius:25px;font-weight:bold;cursor:pointer}
+.filters button.active,.filters button:hover{background:var(--brown);color:white}
+.recipe{background:var(--paper);border:1px solid #e9d8c7;border-top:6px solid var(--orange);border-radius:8px;padding:18px;margin:0 auto 28px;box-shadow:0 5px 18px #60391a12;scroll-margin-top:85px}
+.recipe-heading{text-align:center;margin-bottom:14px}
+.category{display:inline-block;color:#9a5a2c;text-transform:uppercase;letter-spacing:.12em;font:700 .72rem Arial,sans-serif}
+.recipe h2{color:var(--brown);font-size:clamp(1.35rem,4vw,2rem);margin:7px 0 0}
+.page-image{display:block;width:100%;height:auto;max-width:760px;margin:0 auto;border:1px solid #eee}
+.top-link{display:block;text-align:right;color:var(--brown);margin:12px 0 0;font:600 .85rem Arial,sans-serif;text-decoration:none}
+footer{background:#f1dfcb;border-top:5px solid var(--orange);padding:30px 16px;text-align:center}
+footer h2{color:var(--brown);margin:0 0 8px}
+footer p{line-height:1.5}
+.email{display:inline-block;background:var(--brown);color:white;text-decoration:none;padding:12px 20px;border-radius:28px;font:600 .95rem Arial,sans-serif}
+.small{font-size:.82rem;color:#6d5b50;margin-top:18px}
+[hidden]{display:none!important}
+@media(min-width:700px){.recipe{padding:24px 30px}.page-image{width:min(100%,760px)}}
+</style>
+</head>
+<body id="top">
+<header>
+  <h1>My Little Recipe Book</h1>
+  <p>A collection of Korean and Italian favorites</p>
+</header>
+<nav>
+  <a href="#top">Home</a>
+  <a href="#recipes">All Recipes</a>
+  <a href="#contact">Contact the Owner</a>
+</nav>
+<main id="recipes">
+  <div class="intro">
+    <p>Welcome to my recipe book! Explore my collection of comforting Korean and Italian dishes. Each recipe is shown in its original cookbook-page design, including its ingredients and cooking instructions.</p>
+  </div>
+  <div class="filters" aria-label="Filter recipes">
+    <button class="active" data-filter="all">All recipes</button>
+    <button data-filter="korean">Korean</button>
+    <button data-filter="italian">Italian</button>
+  </div>
+  
+        <article class="recipe" data-category="korean" id="recipe-1">
+          <div class="recipe-heading">
+            <span class="category">Korean recipe</span>
+            <h2>Tteokbokki</h2>
+          </div>
+          <img class="page-image" src="data:image/jpeg;base64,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
